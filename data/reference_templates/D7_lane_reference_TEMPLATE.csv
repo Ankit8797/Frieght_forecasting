@@ -1,0 +1,13 @@
+origin_port,origin_country,destination_port,commodity,distance_nm,chokepoint_or_canal,value_provenance,source,notes
+Newcastle,Australia,Paradip,thermal coal,,,,,
+Newcastle,Australia,Visakhapatnam,thermal coal,,,,,
+Newcastle,Australia,Haldia,thermal coal,,,,,
+Newcastle,Australia,Kolkata,thermal coal,,,,,
+Richards Bay,South Africa,Paradip,thermal coal,,,,,
+Richards Bay,South Africa,Visakhapatnam,thermal coal,,,,,
+Richards Bay,South Africa,Haldia,thermal coal,,,,,
+Richards Bay,South Africa,Kolkata,thermal coal,,,,,
+Indonesia (port to be chosen),Indonesia,Paradip,thermal coal,,,,,
+Indonesia (port to be chosen),Indonesia,Visakhapatnam,thermal coal,,,,,
+Indonesia (port to be chosen),Indonesia,Haldia,thermal coal,,,,,
+Indonesia (port to be chosen),Indonesia,Kolkata,thermal coal,,,,,

@@ -1,0 +1,5 @@
+vessel_class,baltic_index,baltic_reference_dwt_t,dwt_min_t,dwt_max_t,design_draft_m,laden_speed_kn,fuel_burn_laden_t_per_day,fuel_burn_ballast_t_per_day,fuel_burn_port_t_per_day,base_hire_usd_per_day,base_hire_reference_bdi,value_provenance,source,notes
+Handysize,BHSI,,,,,,,,,,,,,
+Supramax,BSI,,,,,,,,,,,,,
+Panamax,BPI,,,,,,,,,,,,,
+Capesize,BCI,,,,,,,,,,,,,

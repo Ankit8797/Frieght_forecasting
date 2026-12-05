@@ -1,0 +1,5 @@
+destination_port,latest_final_fiscal_year,cargo_mmt_latest_final_fy,cargo_provenance,max_draft_m,max_loa_m,max_vessel_dwt_t,discharge_rate_t_per_day,port_charges_usd_per_t,expected_wait_days,demurrage_usd_per_day,value_provenance,source,notes
+Paradip,2024-25,150.408,"measured (D5, Ministry of Ports, Shipping and Waterways)",,,,,,,,,,
+Visakhapatnam,2024-25,82.623,"measured (D5, Ministry of Ports, Shipping and Waterways)",,,,,,,,,,
+Haldia,2024-25,47.31,"measured (D5, Ministry of Ports, Shipping and Waterways)",,,,,,,,,,
+Kolkata,2024-25,16.641,"measured (D5, Ministry of Ports, Shipping and Waterways)",,,,,,,,,,
